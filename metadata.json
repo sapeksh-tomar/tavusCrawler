@@ -1,0 +1,6 @@
+{
+  "name": "Tavus Crawler",
+  "description": "Professional web crawler and knowledge base builder powered by Tavus API. Crawl websites, extract content, and build structured knowledge bases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
